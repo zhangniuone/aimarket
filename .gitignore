@@ -1,0 +1,26 @@
+# 工具、成品和站点数据
+.tools/
+/bin/
+aimarket-data/
+node_modules/
+frontend/dist/
+
+# 密钥和数据库
+*.keystore
+*.keystore.pass
+*.pem
+.env*
+*.db
+*.db-*
+*.bak
+
+# 只留在本机：需求、设计文档、AI 对话记录和启动脚本
+/需求.txt
+/docs/*
+!/docs/使用说明.md
+!/docs/部署说明.md
+.claude*/
+_claude_backup/
+CLAUDE.md
+AGENTS.md
+/*.bat

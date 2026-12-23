@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="app">AI Market</string>
+  <string name="running">站点正在运行</string>
+  <string name="stopped">站点已停止</string>
+  <string name="starting">正在启动…</string>
+  <string name="open">在浏览器中打开</string>
+  <string name="start">启动</string>
+  <string name="stop">停止</string>
+  <string name="restore">从备份恢复</string>
+  <string name="passphrase">备份口令</string>
+  <string name="cancel">取消</string>
+  <string name="note">只有运行时才能使用站点。系统可能在后台停止它，重新打开本应用即可再次启动。同一站点不要在两台设备上同时运行。</string>
+</resources>

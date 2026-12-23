@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="app">AI Market</string>
+  <string name="running">Your site is running</string>
+  <string name="stopped">Your site is stopped</string>
+  <string name="starting">Starting…</string>
+  <string name="open">Open in browser</string>
+  <string name="start">Start</string>
+  <string name="stop">Stop</string>
+  <string name="restore">Restore from backup</string>
+  <string name="passphrase">Backup passphrase</string>
+  <string name="cancel">Cancel</string>
+  <string name="note">The site works only while it is running. Android may stop it in the background; open this app to start it again. Do not run the same site on two devices.</string>
+</resources>
